@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Crimson Text", Georgia, serif;
+  --font-sans: "Montserrat", system-ui, sans-serif;
+  --font-mono: "Space Mono", ui-monospace, monospace;
+}
+html, body, #root { height: 100%; margin: 0; }
+body { font-family: var(--font-sans); background: #f3ece2; color: #3b2a20; -webkit-font-smoothing: antialiased; }
+button { cursor: pointer; }
